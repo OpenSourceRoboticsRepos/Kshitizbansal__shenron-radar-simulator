@@ -1,0 +1,38 @@
+INPUT : "lidar"
+
+NOISE : True
+
+BUILDINGS : True
+
+RADAR_TYPE : ti_cascade # 1. radarbook | 2. ti_cascade
+
+INDOOR : False
+
+RADAR_MOVING : False
+
+RAY_TRACING : False
+
+PATHS :
+
+  LIDAR_PATH : "/home/Kshitiz/semantic_lidar"
+
+  # LIDAR_FOLDERS : ["semantic_lidar"]
+
+  OUT_PATH : "/home/Kshitiz/semantic_lidar/"
+
+RANGE_MIN : [-10.0, 0.0, -2]
+
+RANGE_MAX : [10.0, 30.0, 2.0]
+
+VOXEL_THETA : 2.0
+
+VOXEL_PHI : 2.0
+
+LOBE_FRAC : 0.9
+
+SPEC_LOBE_EXP : 4.0
+
+USE_SPEC : True
+
+USE_DIFF : True
+
